@@ -1,1 +1,1 @@
-https://docs.tw-project.it/
+https://docs.tw-project.it/plugins/controlx
